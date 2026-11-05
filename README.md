@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Radman</h1>
 <h3 align="center">Software Engineer & AI Architect | Technical Lead @ OURO | Founder of RAYZA</h3>
 
-- Technical Lead @ OURO
+- Ai Expert @ OURO
 
 - 🌱 Full-Stack developer & AI Specialist
 
