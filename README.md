@@ -1,6 +1,6 @@
 ## Hi, I'm Radman 👋
 
-**Senior Full Stack Engineer: AI products, LLM agents & RAG** · Muscat, Oman 🇴🇲
+**Full Stack & AI Engineer: AI products, LLM agents & RAG** · Muscat, Oman 🇴🇲
 
 I build software end to end, from React/TypeScript front ends to Python and Node back ends on PostgreSQL. For the last few years most of my work has been putting AI into production for real businesses in the Gulf: tool-calling agents, RAG systems, voice AI, and the ERPs and admin platforms around them. I've shipped EN / AR / FA products, RTL included.
 
