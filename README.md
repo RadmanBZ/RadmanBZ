@@ -23,7 +23,7 @@ I build software end to end, from React/TypeScript front ends to Python and Node
 | [**erp-inventory-platform**](https://github.com/RadmanBZ/erp-inventory-platform) | Multi-warehouse distribution ERP: append-only stock ledger with weighted average cost, purchasing, sales, Oman VAT tax invoices, RBAC with hash-chained audit trail, outbox sync to the CRM, AI assistant over read-only tools. NestJS, Prisma, Postgres, Next.js |
 | [**micro-inventory-sync**](https://github.com/RadmanBZ/micro-inventory-sync) | Instagram DMs → LLM structured extraction → stock reservation. Signed and idempotent webhooks, row locking, tested and CI'd |
 
-*ERP and workflow-automation projects are on the way. Pinned repos below.*
+*A workflow-automation project is on the way. Pinned repos below.*
 
 ### Stack I actually use
 
