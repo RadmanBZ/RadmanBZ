@@ -19,9 +19,10 @@ I build software end to end, from React/TypeScript front ends to Python and Node
 
 | Project | What it shows |
 |---|---|
+| [**rag-crm-agent**](https://github.com/RadmanBZ/rag-crm-agent) | Multi-tenant EN/AR/FA AI support & sales agent: cited RAG answers, tool calling (orders, tickets, leads), human hand-off inbox, CRM with AI lead scoring. FastAPI, Postgres RLS, pgvector, Gemini, Next.js |
 | [**micro-inventory-sync**](https://github.com/RadmanBZ/micro-inventory-sync) | Instagram DMs → LLM structured extraction → stock reservation. Signed and idempotent webhooks, row locking, tested and CI'd |
 
-*More production-style projects on multilingual RAG, agents and ERP systems are on the way. Pinned repos below.*
+*ERP and workflow-automation projects are on the way. Pinned repos below.*
 
 ### Stack I actually use
 
