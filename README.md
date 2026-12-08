@@ -19,6 +19,7 @@ I build software end to end, from React/TypeScript front ends to Python and Node
 
 | Project | What it shows |
 |---|---|
+| [**rayza-accounting-agent**](https://github.com/RadmanBZ/rayza-accounting-agent) | **RAYZA Books**, an AI accounting agent: double-entry ledger, Oman VAT return, SPF payroll, bank reconciliation, IFRS reports and month-end close. Own agent loop with 28 risk-tiered tools, human approval for every write, injection guardrails, RAG with citations, traces and CI-gated evals. FastAPI, Postgres, pgvector, Gemini, Next.js |
 | [**rag-crm-agent**](https://github.com/RadmanBZ/rag-crm-agent) | Multi-tenant EN/AR/FA AI support & sales agent: cited RAG answers, tool calling (orders, tickets, leads), human hand-off inbox, CRM with AI lead scoring. FastAPI, Postgres RLS, pgvector, Gemini, Next.js |
 | [**erp-inventory-platform**](https://github.com/RadmanBZ/erp-inventory-platform) | **RAYZA**, a multi-warehouse distribution ERP: append-only stock ledger with weighted average cost, purchasing, sales, Oman VAT tax invoices, RBAC with hash-chained audit trail, outbox sync to the CRM, AI assistant over read-only tools. NestJS, Prisma, Postgres, Next.js |
 | [**rayza-flow**](https://github.com/RadmanBZ/rayza-flow) | **RAYZA Flow**, a durable workflow automation engine: visual drag-and-drop editor, signed webhooks and cron, Postgres-backed queue with leases, checkpointed steps, retries with backoff, idempotency keys and a replayable dead-letter queue, live run logs, HTTP/Gemini/email/CRM/ERP nodes. Fastify, Drizzle, Postgres, React, React Flow |
